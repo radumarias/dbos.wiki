@@ -11,3 +11,10 @@ We want to create a kernel that takes advantages of the the technologies and ben
     - [rdma](https://crates.io/crates/rdma)
     - [async-rdma](https://crates.io/crates/async-rdma)
     - [rdma-core-sys](https://crates.io/crates/rdma-core-sys)
+- QUIC network layer    
+    crates:
+    - [quinn](https://crates.io/crates/quinn)
+    - [h3-quinn](https://crates.io/crates/h3-quinn)
+    - [iroh-quinn](https://crates.io/crates/iroh-quinn)
+- very performant relational SQL distributed database: Similar to [sqlite](https://www.sqlite.org) or [tidb](https://github.com/pingcap/tidb)
+- NoSQL distributed `ACID` database similar to [MongoDB](https://www.mongodb.com), [zetta](https://github.com/zhihu/zetta) or [tidis](https://github.com/yongman/tidis)
