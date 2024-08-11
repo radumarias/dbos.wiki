@@ -1,7 +1,6 @@
 We want to create a kernel that takes advantage of the new technologies and benefit of the new hardware enchantments like:
 - [SIMD](https://en.wikipedia.org/wiki/Single_instruction,_multiple_data) single instruction/multiple data
     - [simd](https://doc.rust-lang.org/std/simd/index.html)
-    - [rdma](https://crates.io/crates/rdma)
 - [Zero-copy from disk](https://en.wikipedia.org/wiki/Zero-copy)
     - [zerocopy](https://docs.rs/zerocopy/latest/zerocopy)
 - [RDMA](https://en.wikipedia.org/wiki/Remote_direct_memory_access) remote direct memory access
