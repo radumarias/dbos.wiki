@@ -1,4 +1,4 @@
-We want to create a kernel that takes advantage of the new technologies and benefit of the new hardware enchantments like:
+We want to create a kernel that takes advantage of the new technologies and benefit of the new hardware optimizations like:
 - [SIMD](https://en.wikipedia.org/wiki/Single_instruction,_multiple_data) single instruction/multiple data
     - [simd](https://doc.rust-lang.org/std/simd/index.html)
 - [Zero-copy from disk](https://en.wikipedia.org/wiki/Zero-copy)
