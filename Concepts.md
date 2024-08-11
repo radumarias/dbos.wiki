@@ -17,3 +17,9 @@ We want to create a kernel that takes advantages of the the technologies and ben
     - [iroh-quinn](https://crates.io/crates/iroh-quinn)
 - Very performant relational `SQL` distributed database similar to [sqlite](https://www.sqlite.org) or [tidb](https://github.com/pingcap/tidb)
 - NoSQL distributed `ACID` database similar to [MongoDB](https://www.mongodb.com), [zetta](https://github.com/zhihu/zetta) or [tidis](https://github.com/yongman/tidis)
+- Distributed filesystem
+    - communication with QUIC
+    - sync with `Mainline DHT` and `BitTorrent`
+    - encryption using [rencfs](https://github.com/radumarias/rencfs)
+    - [deduplication](https://en.wikipedia.org/wiki/Data_deduplication)
+    - [compression](https://en.wikipedia.org/wiki/Data_compression) using [LZ4](https://en.wikipedia.org/wiki/LZ4_(compression_algorithm))
