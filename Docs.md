@@ -1,1 +1,3 @@
 - https://csc-knu.github.io/sys-prog/books
+- https://os.phil-opp.com
+- http://www.randomhacks.net/bare-metal-rust
