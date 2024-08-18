@@ -6,3 +6,7 @@
 - http://www.randomhacks.net/bare-metal-rust
 - https://csc-knu.github.io/sys-prog/books
 - https://github.com/moturus/motor-os
+
+db
+
+- https://blog.sylver.dev/build-your-own-sqlite-part-1-listing-tables
