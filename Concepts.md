@@ -15,6 +15,7 @@ We want to create a kernel that takes advantage of the new technologies and bene
     - [Raft](https://en.wikipedia.org/wiki/Raft_(algorithm))
 - NoSQL distributed `ACID` database similar to [MongoDB](https://www.mongodb.com), [zetta](https://github.com/zhihu/zetta) or [tidis](https://github.com/yongman/tidis)
     - [Raft](https://en.wikipedia.org/wiki/Raft_(algorithm))
+    - https://blog.sylver.dev/build-your-own-sqlite-part-2-scanning-large-tables
 - Distributed filesystem
     - Communication with [QUIC](https://en.wikipedia.org/wiki/QUIC)
     - Sync with `Mainline DHT` and `BitTorrent`
