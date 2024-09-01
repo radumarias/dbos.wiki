@@ -11,12 +11,13 @@ We want to create a kernel that takes advantage of the new technologies and bene
     - [quinn](https://crates.io/crates/quinn)
     - [h3-quinn](https://crates.io/crates/h3-quinn)
     - [iroh-quinn](https://crates.io/crates/iroh-quinn)
-- Very performant relational `SQL` distributed database similar to [sqlite](https://www.sqlite.org) or [tidb](https://github.com/pingcap/tidb)
-    - [Raft](https://en.wikipedia.org/wiki/Raft_(algorithm))
-- NoSQL distributed `ACID` database similar to [MongoDB](https://www.mongodb.com), [zetta](https://github.com/zhihu/zetta) or [tidis](https://github.com/yongman/tidis)
+- NoSQL distributed `ACID` database similar to [tikv](https://github.com/tikv/tikv), [MongoDB](https://www.mongodb.com), [Redis](https://redis.io/), [zetta](https://github.com/zhihu/zetta) or [tidis](https://github.com/yongman/tidis)
     - [Raft](https://en.wikipedia.org/wiki/Raft_(algorithm))
     - https://blog.sylver.dev/build-your-own-sqlite-part-2-scanning-large-tables
+- Very performant relational `SQL` distributed database similar to [sqlite](https://www.sqlite.org) or [tidb](https://github.com/pingcap/tidb)
+    - [Raft](https://en.wikipedia.org/wiki/Raft_(algorithm))
 - Distributed filesystem
+    - One option [rfs](https://github.com/radumarias/rfs)
     - Communication with [QUIC](https://en.wikipedia.org/wiki/QUIC)
     - Sync with `Mainline DHT` and `BitTorrent`
     - Encryption using [rencfs](https://github.com/radumarias/rencfs)
