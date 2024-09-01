@@ -6,6 +6,7 @@
 - http://www.randomhacks.net/bare-metal-rust
 - https://csc-knu.github.io/sys-prog/books
 - https://github.com/moturus/motor-os
+- https://www.quora.com/What-would-it-take-to-write-a-kernel-entirely-in-Rust-Could-this-ever-be-done-for-modern-computer-systems-Is-there-any-benefit-of-doing-so-if-so
 
 db
 
