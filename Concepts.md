@@ -7,10 +7,16 @@ We want to create a kernel that takes advantage of the new technologies and bene
     - [rdma](https://crates.io/crates/rdma)
     - [async-rdma](https://crates.io/crates/async-rdma)
     - [rdma-core-sys](https://crates.io/crates/rdma-core-sys)
+- [Unikernel architecture](https://en.wikipedia.org/wiki/Unikernel)
+    - Designed to run a single appliction statically linked to OS for maximum performance
+- [Microkernel](https://en.wikipedia.org/wiki/Microkernel) architecture
+    - Use only the modules that you need
 - QUIC network layer
     - [quinn](https://crates.io/crates/quinn)
     - [h3-quinn](https://crates.io/crates/h3-quinn)
     - [iroh-quinn](https://crates.io/crates/iroh-quinn)
+- Sandboxed applications
+    - Every app runs in a protected sandbox isolated from OS other apps having access only to what you provide
 - NoSQL distributed `ACID` database similar to [tikv](https://github.com/tikv/tikv), [MongoDB](https://www.mongodb.com), [Redis](https://redis.io/), [zetta](https://github.com/zhihu/zetta) or [tidis](https://github.com/yongman/tidis)
     - [Raft](https://en.wikipedia.org/wiki/Raft_(algorithm))
     - https://blog.sylver.dev/build-your-own-sqlite-part-2-scanning-large-tables
